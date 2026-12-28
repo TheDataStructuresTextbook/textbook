@@ -1,0 +1,84 @@
+name: Report a companion-code problem
+description: Report incorrect or broken public examples or starter code.
+title: '[Code defect] '
+labels:
+- 'type: code defect'
+- 'status: needs review'
+body:
+- type: markdown
+  attributes:
+    value: '**Public report:** Please search existing issues first. Do not include student records, grades, personal information, credentials, private materials, or instructor-only solutions.'
+- type: dropdown
+  id: edition
+  attributes:
+    label: Language edition
+    description: Choose the affected companion edition.
+    options:
+    - Code It - Python
+    - Code It - C++
+    - Code It - Java
+    - Multiple editions
+    - Other / not sure
+  validations:
+    required: true
+- type: input
+  id: chapter
+  attributes:
+    label: Chapter or resource
+    description: Give the chapter number/title or resource name.
+    placeholder: Chapter 6 - Recursion
+  validations:
+    required: true
+- type: input
+  id: chapter_version
+  attributes:
+    label: Chapter version
+    description: Use the version printed in the chapter if visible. Enter Unknown if you cannot find it.
+    placeholder: v. YYYY.MM.DD.N
+  validations:
+    required: true
+- type: input
+  id: volume_version
+  attributes:
+    label: Volume version (if applicable)
+    description: Use the volume information page if you are using a combined PDF.
+    placeholder: v. YYYY.MM.DD.N
+  validations:
+    required: false
+- type: input
+  id: location
+  attributes:
+    label: Location
+    description: Provide a section, printed page number, problem number, figure, or file path.
+    placeholder: Section 6.3, printed page 24
+  validations:
+    required: true
+- type: input
+  id: environment
+  attributes:
+    label: Environment
+    description: Include language/compiler/interpreter version, OS, and relevant tooling.
+    placeholder: Python 3.x on Windows 11
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    description: Give the smallest relevant example or steps. Do not include private data or solutions.
+  validations:
+    required: true
+- type: textarea
+  id: expected_actual
+  attributes:
+    label: Expected and actual behavior
+    description: Describe what should happen and what happened instead.
+  validations:
+    required: true
+- type: textarea
+  id: suggested_correction
+  attributes:
+    label: Suggested correction (optional)
+    description: If you have a suggestion, include it.
+  validations:
+    required: false

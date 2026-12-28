@@ -1,0 +1,52 @@
+name: Suggest an improvement
+description: Suggest an explanation, exercise, topic, or other improvement.
+title: '[Suggestion] '
+labels:
+- 'type: enhancement'
+- 'status: needs review'
+body:
+- type: markdown
+  attributes:
+    value: '**Public report:** Please search existing issues first. Do not include student records, grades, personal information, credentials, private materials, or instructor-only solutions.'
+- type: dropdown
+  id: edition
+  attributes:
+    label: Edition
+    description: Choose the affected edition.
+    options:
+    - Core
+    - Code It - Python
+    - Code It - C++
+    - Code It - Java
+    - Multiple editions
+    - Other / not sure
+  validations:
+    required: true
+- type: input
+  id: chapter
+  attributes:
+    label: Chapter or resource (if applicable)
+    description: Identify the relevant topic or resource.
+  validations:
+    required: false
+- type: input
+  id: version
+  attributes:
+    label: Version (if applicable)
+    description: Provide the edition, chapter, or volume version if known.
+  validations:
+    required: false
+- type: textarea
+  id: suggestion
+  attributes:
+    label: What would you improve?
+    description: Describe the suggestion and why it would help learners or instructors.
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Suggested approach (optional)
+    description: Give any example or proposed improvement.
+  validations:
+    required: false

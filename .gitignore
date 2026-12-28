@@ -1,0 +1,28 @@
+# Publish finished binary artifacts through Releases, not Git history.
+*.pdf
+*.docx
+*.pptx
+*.zip
+
+# Never publish private materials or credentials.
+private/
+instructor-resources/
+solutions/
+.env
+.env.*
+!.env.example
+
+# Common development artifacts.
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vs/
+bin/
+obj/
+build/
+out/
+*.class

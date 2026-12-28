@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "When citing this textbook, use the preferred book citation and include the relevant edition, version, and publication date."
+title: "The Data Structures Textbook"
+authors:
+  - family-names: Baugh
+    given-names: John
+url: "https://thedatastructurestextbook.com"
+preferred-citation:
+  type: book
+  title: "The Data Structures Textbook"
+  authors:
+    - family-names: Baugh
+      given-names: John
+  url: "https://thedatastructurestextbook.com"

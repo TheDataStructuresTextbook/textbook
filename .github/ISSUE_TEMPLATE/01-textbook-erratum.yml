@@ -1,0 +1,85 @@
+name: Report a textbook error
+description: Report a suspected mathematical, conceptual, typographical, or other error in the textbook.
+title: '[Erratum] '
+labels:
+- 'type: erratum'
+- 'status: needs review'
+body:
+- type: markdown
+  attributes:
+    value: '**Public report:** Please search existing issues first. Do not include student records, grades, personal information, credentials, private materials, or instructor-only solutions.'
+- type: dropdown
+  id: edition
+  attributes:
+    label: Edition
+    description: Choose the affected edition.
+    options:
+    - Core
+    - Code It - Python
+    - Code It - C++
+    - Code It - Java
+    - Multiple editions
+    - Other / not sure
+  validations:
+    required: true
+- type: input
+  id: chapter
+  attributes:
+    label: Chapter or resource
+    description: Give the chapter number/title or resource name.
+    placeholder: Chapter 6 - Recursion
+  validations:
+    required: true
+- type: input
+  id: chapter_version
+  attributes:
+    label: Chapter version
+    description: Use the version printed in the chapter if visible. Enter Unknown if you cannot find it.
+    placeholder: v. YYYY.MM.DD.N
+  validations:
+    required: true
+- type: input
+  id: volume_version
+  attributes:
+    label: Volume version (if applicable)
+    description: Use the volume information page if you are using a combined PDF.
+    placeholder: v. YYYY.MM.DD.N
+  validations:
+    required: false
+- type: input
+  id: location
+  attributes:
+    label: Location
+    description: Provide a section, printed page number, problem number, figure, or file path.
+    placeholder: Section 6.3, printed page 24
+  validations:
+    required: true
+- type: dropdown
+  id: category
+  attributes:
+    label: Error category
+    description: Choose the closest category.
+    options:
+    - Conceptual or mathematical
+    - Algorithm or time complexity
+    - Typographical or formatting
+    - Exercise or example
+    - Cross-edition inconsistency
+    - Broken link
+    - Other
+  validations:
+    required: true
+- type: textarea
+  id: description
+  attributes:
+    label: Describe the suspected error
+    description: Explain the issue and why it may need correction.
+  validations:
+    required: true
+- type: textarea
+  id: suggested_correction
+  attributes:
+    label: Suggested correction (optional)
+    description: If you have a suggestion, include it.
+  validations:
+    required: false
