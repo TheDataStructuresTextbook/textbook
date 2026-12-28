@@ -1,15 +1,30 @@
-# License notice
+# Licensing
 
 ## Textbook materials
 
-The Data Structures Textbook by John Baugh is distributed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-nc-sa/4.0/), as identified in the associated published textbook materials.
+The Data Structures Textbook by John P. Baugh, including the Core volume
+and the C++, Java, and Python Code It companion volumes, is licensed under
+the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+license (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-[License legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en)
+[Full license text](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)
 
-When attributing the textbook, include the author, title, relevant version, source link, the license, and an indication of any changes.
+When attributing the textbook, include the author's name, the title, the
+applicable version, a link to the source, a link to the license, and an
+indication of any changes.
 
 ## Companion source code
 
-The license notice for any publicly distributed companion-code package should identify its applicable license. A separate source-code license has not been selected by this starter setup. Review and approve any code licensing notice before publishing companion source code or starter files.
+The original source code distributed in the publicly available C++, Java,
+and Python student source-code packages is licensed under the
+[MIT License](LICENSE-CODE.txt). This includes the packages published in
+release [v2026.12.28.1](https://github.com/TheDataStructuresTextbook/textbook/releases/tag/v2026.12.28.1)
+and subsequent releases unless otherwise indicated.
 
-Do not publish instructor-only solutions, private authoring source, or third-party materials without explicit authorization.
+Third-party software and libraries remain subject to their respective
+licenses.
+
+The MIT License applies only to the publicly distributed student source
+code and does not extend to textbook content, lecture slides,
+instructor-only materials, or other project materials. Other educational
+materials are subject to their accompanying license notices.
