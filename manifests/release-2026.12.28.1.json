@@ -1,0 +1,1592 @@
+{
+  "schema_version": 1,
+  "release_tag": "v2026.12.28.1",
+  "publication_date": null,
+  "summary": "Initial publication of Volume I (Chapters 1–15), following comprehensive technical, pedagogical, editorial, and accessibility review.",
+  "artifacts": [
+    {
+      "kind": "volume",
+      "edition": "core",
+      "volume": 1,
+      "filename": "ds-core-volume-1.pdf",
+      "version": "v. 2026.12.27.1",
+      "size_bytes": 16918549,
+      "sha256": "7438b7c2a836c1bcc116745dbea8709605f24d29f9bfa01d58d483a2da9787bf"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 1,
+      "filename": "ch1-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 650888,
+      "sha256": "293a0c4b498699bfe3e0739205b4e0d1e3281652a09b00f50aad1a5071b71c09"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 2,
+      "filename": "ch2-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 289818,
+      "sha256": "cb380b55450492d7f17ba8082b5be53dbb7c19dc2dae68fab5c4d57886ada07a"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 3,
+      "filename": "ch3-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 4487555,
+      "sha256": "c63e86407f00f419ad5ecc9fa95ab59c88bdb4e6aab91ef39bdd8156c50190af"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 4,
+      "filename": "ch4-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 381250,
+      "sha256": "ad7981682b782c3df917827946d47c04d4963249685e9956fabd7562df2fd87d"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 5,
+      "filename": "ch5-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 315744,
+      "sha256": "77d7a4fd3a95ac1950762d08fb7a753aa28d27faa957959fec55ff740a15bfe2"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 6,
+      "filename": "ch6-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 809720,
+      "sha256": "b9833aed4b047efdeffbf24d92b95eaac1e20242c1fd610a45d8b0b1aca57141"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 7,
+      "filename": "ch7-ds-core.pdf",
+      "version": "v. 2026.12.24.1",
+      "size_bytes": 664138,
+      "sha256": "ca242490344336cb4df82e35eb11c25373f306ff8c6310914e94ad6187c13eac"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 8,
+      "filename": "ch8-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 871247,
+      "sha256": "f9d91b2f35b844e78c5a2837939936d13425dd3589fd0b6defc19771603b2051"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 9,
+      "filename": "ch9-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 740598,
+      "sha256": "8a4af4878f2ddfa6a9f3ffa1426dc8ef118bc61e73a2b364f8ce716ddb9f6767"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 10,
+      "filename": "ch10-ds-core.pdf",
+      "version": "v. 2026.12.12.1",
+      "size_bytes": 831937,
+      "sha256": "3470c985f9dff023b5ec3630c2e3f4b8e7cbec2ecd33d79cbfa4f5ffd726d1b6"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 11,
+      "filename": "ch11-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 758003,
+      "sha256": "64842632930064dd7ec3d5b8a0b8e3201b42da0ff21a513c311cab75ce8831ca"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 12,
+      "filename": "ch12-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 1026735,
+      "sha256": "ba494cb17e30dd19504527c084676fdf3d6502099cfaaa5d3db1a5b597d9513b"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 13,
+      "filename": "ch13-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 1129816,
+      "sha256": "0ba950130fd1530a022a64b83c3e81614a7b8e2df7788fb9b5de95c9b1f00d92"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 14,
+      "filename": "ch14-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 949871,
+      "sha256": "3cad668b4e10e60c042584e939fb2117a9379f287e751179db75ff16de11bcf1"
+    },
+    {
+      "kind": "chapter",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 15,
+      "filename": "ch15-ds-core.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 846099,
+      "sha256": "451a99025ce414660598ede3edb24e2886f5dc12efe5db0061e6dbe07d65a46e"
+    },
+    {
+      "kind": "volume",
+      "edition": "python",
+      "volume": 1,
+      "filename": "ds-code-python-volume-1.pdf",
+      "version": "v. 2026.12.27.1",
+      "size_bytes": 3043969,
+      "sha256": "d51c8c5f5037bcebc227743f906f0e044ac87ee54b85471428210ace1783564f"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 1,
+      "filename": "ch1-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 394379,
+      "sha256": "50a9f91049c3a394161051dc77bbb927269c5846d5a3d3cedf8b86a7af6e9963"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 1,
+      "filename": "ch1-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 16532,
+      "sha256": "827806eb96af32e89a47b36a12fe2f106b87dce94d37a5e597c113a6ccc92860"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 2,
+      "filename": "ch2-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 347444,
+      "sha256": "1b1c435b983f984ebc6063dfd68b9db8d09479e77ee075070789c0a0fac942c8"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 2,
+      "filename": "ch2-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 17294,
+      "sha256": "4e649ba24794b9a197a4aa2770fb20bfaf8edcc0f9da8424f3f02d458ba7c11f"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 3,
+      "filename": "ch3-ds-code-python.pdf",
+      "version": "v. 2026.12.23.2",
+      "size_bytes": 471451,
+      "sha256": "d71e945b60720e6265a6a6aebdc56c6ff5af33102f6a1f385b6578ecb6a07a98"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 3,
+      "filename": "ch3-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 94339,
+      "sha256": "d6a40fcc5502869edf8c51e9dbcff8896e74ba9c7b91bdd31335c26fdf46a359"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 4,
+      "filename": "ch4-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 137590,
+      "sha256": "211bbaef56144fa6010001b9241e8c94bdca3c21bf6118cd8769ad462427c1b8"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 4,
+      "filename": "ch4-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 23285,
+      "sha256": "f72edf1039de15dbcbd7f9750e01f9585e9e33555a7da148e47a9ea8bafdf016"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 5,
+      "filename": "ch5-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 161061,
+      "sha256": "17df173dd9344490b4dd13e015acd721b03093aa877e6a1d0bc44f10dcb9dde6"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 5,
+      "filename": "ch5-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 37178,
+      "sha256": "45ab5f7303996f6223723939e4e161071cb32d02b32a9b294014df014c2770f0"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 6,
+      "filename": "ch6-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 168200,
+      "sha256": "6f24db52ee462e63c327405d6dfa0be3f141010fc1d5e5cece233ac69ebf83d2"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 6,
+      "filename": "ch6-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 19943,
+      "sha256": "43d71af09596c9932bf77e54024a1765989dd0b4a561d6802c117d09a7bb68e9"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 7,
+      "filename": "ch7-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 186831,
+      "sha256": "ba9027127f79f5f91763a150703fe91706989de3b977024e72340b5246a63355"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 7,
+      "filename": "ch7-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 37187,
+      "sha256": "272d0ed96d437a9e4580e54184970c63bab9d9319f2cf16c6f8c3099f1e2609e"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 8,
+      "filename": "ch8-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 140235,
+      "sha256": "5d49b608261ba9fde26d0ab4efd1bc9ecde18a97875a6ca1c683a4e15a5257f2"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 8,
+      "filename": "ch8-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 155464,
+      "sha256": "a82950b8cb4ea5d5568f4ac516f35d045ff68c03cd22c994fa66f7b5cbe42ecc"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 9,
+      "filename": "ch9-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 138379,
+      "sha256": "160f0091d3a30118c36a4d55d7f68adb9ce3fb89225a1b11d50c62d77baf97a7"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 9,
+      "filename": "ch9-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 224817,
+      "sha256": "b30b9c8e6ca7bedf202a337ef01e8f3b435f9e581d9b15797bf8d2833b12dc9e"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 10,
+      "filename": "ch10-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 145393,
+      "sha256": "ae8e7d5a1c30dcb6d93bdb2ef7da763818dd0b2bcf30616f2503b5b9793da117"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 10,
+      "filename": "ch10-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 261960,
+      "sha256": "9f6669c6e238fc740460c68cb8153a3875d4fc1611e2a995586856f2368e6356"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 11,
+      "filename": "ch11-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 141142,
+      "sha256": "0666f83e792243b32e795b887c5948c1fef4df4f677f82d4e23542dac1e9d29f"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 11,
+      "filename": "ch11-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 118193,
+      "sha256": "73ed464e02237988bf7035de88a4d7ff2e154e44e58d178cdcb4fc8a47234a77"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 12,
+      "filename": "ch12-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 159025,
+      "sha256": "80ac1fb5ab38f93020933e2b0094d3f14f27ce6d9c5dfacb54a65abbabf575b7"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 12,
+      "filename": "ch12-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 10984,
+      "sha256": "495c7e9576dd8cabf220f0922387f23e2aee2ecfce9fc2087ad3ce12496b05ca"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 13,
+      "filename": "ch13-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 167386,
+      "sha256": "37ea14ef53e2aeb5c9f2fd60df6da6f8e4d1d65883021fc323897c8d64c82a12"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 13,
+      "filename": "ch13-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 9165,
+      "sha256": "f8cad2c282a1c0531f66a119a4649488a9ff0dd8e0354ea9716f5eb400083ab8"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 14,
+      "filename": "ch14-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 159102,
+      "sha256": "59663e7f269667be2ab5aefe93640aa95d709e8a1efab69f3b87751405074d64"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 14,
+      "filename": "ch14-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 13322,
+      "sha256": "f3f8de3248958e479a13f340d5795463c51bf8a635b92b945edac403473c5432"
+    },
+    {
+      "kind": "chapter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 15,
+      "filename": "ch15-ds-code-python.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 169252,
+      "sha256": "38a91c3f91a1993e6f70dc27caedf0d76a7a68fd67b9dbb6716aa1a419c80f40"
+    },
+    {
+      "kind": "starter",
+      "edition": "python",
+      "volume": 1,
+      "chapter": 15,
+      "filename": "ch15-ds-code-python-source.zip",
+      "version": null,
+      "size_bytes": 20443,
+      "sha256": "782bd05a44cffdb40b50151aa6771f50019810d02d276ec6827be93f4fbb75e2"
+    },
+    {
+      "kind": "volume",
+      "edition": "cpp",
+      "volume": 1,
+      "filename": "ds-code-cpp-volume-1.pdf",
+      "version": "v. 2026.12.27.1",
+      "size_bytes": 3073807,
+      "sha256": "42648cf4da24597bfce970cae00f6ff01fac385ee163ff066e5151918f9da5ff"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 1,
+      "filename": "ch1-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 408594,
+      "sha256": "909e0dc60aecc13e68a37c0b0e2bf5c87d71fb5404d30c8c39fa1b0dce408227"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 1,
+      "filename": "ch1-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 21172,
+      "sha256": "f62a5eb5f71b1d7c2eb4c297e76e5e7fa9f2103d06bceccf37cd592e674b1c36"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 2,
+      "filename": "ch2-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 352099,
+      "sha256": "80a8cd0a3f3affee38e5872e5274bb6345826f397a4901c8a6aaad36c33da4a6"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 2,
+      "filename": "ch2-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 21671,
+      "sha256": "b1598259f45a4aa902dc199254a3d48954cc21bf9e8420ea7dfc76456897354d"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 3,
+      "filename": "ch3-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 494382,
+      "sha256": "5f20ad95278d82d3d2523912b2a64f62071c457c9244e2b8ea66373f818dfa40"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 3,
+      "filename": "ch3-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 107624,
+      "sha256": "58ac6e87b39decfb168b1a04cd2e5db4d10aa8bf98d52b5b24f46a39bbfff761"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 4,
+      "filename": "ch4-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 140234,
+      "sha256": "a390ced311cca3b4ce3c9c75959a524b2260ef0ca3f1e97f04f65259fcfb9212"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 4,
+      "filename": "ch4-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 24514,
+      "sha256": "39a0bf494dedce7087e12d706d9a743163ee93b203944ad59c8038759b79e003"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 5,
+      "filename": "ch5-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 162186,
+      "sha256": "6b1aeea7050a8ebdd01c5bb22ae203f7a8b28919c6e2cba7dac5fe03a12e6bc4"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 5,
+      "filename": "ch5-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 38086,
+      "sha256": "6f58ab065c8f050c7bae0001c498ae2573888ad2cafd2f3f9487b36250a7205f"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 6,
+      "filename": "ch6-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 169467,
+      "sha256": "8dd265506827724d784ccefb9efeafc1901dc7d17da434c8fd5ed977a892df78"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 6,
+      "filename": "ch6-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 19972,
+      "sha256": "4937886d96408845dbcb520700518a1b05cd3ecaeedeae27d59432dcc50cd215"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 7,
+      "filename": "ch7-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 187475,
+      "sha256": "b738441ef2c65f0c70a137ec91b2c58ae0d708310bad0bf8f7c170a94bcae26e"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 7,
+      "filename": "ch7-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 37744,
+      "sha256": "c4c06b1b92504464becf9e38eb55d1ee2edbe26047ac0e32d009c30dfb6ab8e2"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 8,
+      "filename": "ch8-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 141474,
+      "sha256": "c447abe1f4fa92b0ae5d2280b986355a7727f269883bf5bd92a0fcf878ce7750"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 8,
+      "filename": "ch8-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 155702,
+      "sha256": "f0595f1efa1ad94751bfc6e7e0c93218bbbd0a3a422c7e9fb87b8314e3e954ac"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 9,
+      "filename": "ch9-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 145302,
+      "sha256": "7151fec03be0cf5e83422aa84ed62641536c79e2380d78378e8ce87df3b78793"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 9,
+      "filename": "ch9-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 210233,
+      "sha256": "b111ec8f649a6e51c57c6899547b0faf77b018b138b2249cc04de3384ec3fcb5"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 10,
+      "filename": "ch10-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 150780,
+      "sha256": "370ff72318fbdde7d5194f4e62afa6fa3fb0e8b2176fdebe70014b4ec6e2083e"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 10,
+      "filename": "ch10-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 262606,
+      "sha256": "0a57d29c337240fe992aa4835bd69381887a5adae88f03c7cb2e32d7bf4cc555"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 11,
+      "filename": "ch11-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 141057,
+      "sha256": "8dcb42a4b59d2e8b32527e1fa87071a2b719caa6688fab3bf7fdbdda6bd85544"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 11,
+      "filename": "ch11-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 118291,
+      "sha256": "62dceb31b0e0e23cc193d48c1cbdc1affbaa1e355314b3bbfaef09200e28bab4"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 12,
+      "filename": "ch12-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 160766,
+      "sha256": "7c5f320a5db687eb4b0365fff32a6417ef40492cb3ef47e6c21de6b3e1bde7c9"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 12,
+      "filename": "ch12-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 11662,
+      "sha256": "070df25cef3ee58dadb0456633f0a373ac75fc2603ac6e2544fc074675074a2b"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 13,
+      "filename": "ch13-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 167419,
+      "sha256": "6ed7ece1bc74937bedc191d786184c9b4200408d599951377f26108be4dbc797"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 13,
+      "filename": "ch13-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 9797,
+      "sha256": "4d1d4f141befaa8447dc4d6658066d5597f845e47f99f950b2d405debea85ccb"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 14,
+      "filename": "ch14-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 157167,
+      "sha256": "88e748b3409106e3ef8324f2afa0c4c9a3d4ad39bb63316ae06c2f57a7cca9e8"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 14,
+      "filename": "ch14-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 14158,
+      "sha256": "6581286f1691e034ca031be865be121cc70e2c75f29a0ac48aabf2ccd4f4bf5a"
+    },
+    {
+      "kind": "chapter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 15,
+      "filename": "ch15-ds-code-cpp.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 170427,
+      "sha256": "08d4cd9ba6980ea0c364d0aebddb0d34280433843cff6c075434e095664bc04c"
+    },
+    {
+      "kind": "starter",
+      "edition": "cpp",
+      "volume": 1,
+      "chapter": 15,
+      "filename": "ch15-ds-code-cpp-source.zip",
+      "version": null,
+      "size_bytes": 21310,
+      "sha256": "e2c6b9774cecd37ba0aeca2b7111cd3051e31fc6be49ccb1fdd6d010f2c6d4aa"
+    },
+    {
+      "kind": "volume",
+      "edition": "java",
+      "volume": 1,
+      "filename": "ds-code-java-volume-1.pdf",
+      "version": "v. 2026.12.27.1",
+      "size_bytes": 3015620,
+      "sha256": "82573d4601e18bf585478f60aacf34f9922402970efa4fee339b198da8992619"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 1,
+      "filename": "ch1-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 408604,
+      "sha256": "88546e65130420e0728b498587e636b5760489c97bd05a85676323db2350e870"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 1,
+      "filename": "ch1-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 22839,
+      "sha256": "4237d044da7b9bac7f1925b0616252fa7452593c15b1eee149a6a99a87441dde"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 2,
+      "filename": "ch2-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 338780,
+      "sha256": "baa7598b22063606af5e2a2bfb7381a52e7abfb9e0ebaabce0caae97c616a6db"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 2,
+      "filename": "ch2-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 21103,
+      "sha256": "69be355a0b62423e2000bfb8bbc24bc50ee994564b9fb9d9b98f68cb62c3d955"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 3,
+      "filename": "ch3-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 464334,
+      "sha256": "c5aa8e68279f16e09253704e769fb09e1ccce62bf9c9d3fb06d25904721e0c94"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 3,
+      "filename": "ch3-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 108213,
+      "sha256": "729b0ec7cbf961548866e59064b89d1737530f1e664a75cafb9c2a50f42a0e6a"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 4,
+      "filename": "ch4-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 138929,
+      "sha256": "004fb86439b0c63b4824667207c352024fcb034ca0499c4ba5055cd39728191b"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 4,
+      "filename": "ch4-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 24534,
+      "sha256": "2b09ca529eec68f20eb1c7ef9078c8bc79a99bb61d000bf2e14c195e0f52063b"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 5,
+      "filename": "ch5-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 158959,
+      "sha256": "38e53bc89e824ba7694c8ad47367bab5a7d375ecd7526348539a61a3a0dd829c"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 5,
+      "filename": "ch5-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 38878,
+      "sha256": "118d2eea14126e6326d5be6767eaa4d837c2b1c0405d9339942bbb17061e260c"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 6,
+      "filename": "ch6-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 167891,
+      "sha256": "3d34e668d96d0ad8d54d8b617990652209c7d4a0d5f909ba07ef1950cd32457d"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 6,
+      "filename": "ch6-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 20585,
+      "sha256": "4508937d56a918603b76dd0aa6975fe9cc592126c6fe295f0c2e879229d07b5e"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 7,
+      "filename": "ch7-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 185020,
+      "sha256": "4486142133a857dd103d92a53d5fbc629555a5fbd1d2b61bebe3fd2db6f4058f"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 7,
+      "filename": "ch7-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 38318,
+      "sha256": "3d9f53dd93ad961fedcc217225efa73a05bb2ae1bcc68caf70fc5d71ebf3baff"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 8,
+      "filename": "ch8-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 139588,
+      "sha256": "2bb6cfdcac89a95869aa0b0f10fe26fea756e15069d6aaacc491f2a67cb9be24"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 8,
+      "filename": "ch8-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 156186,
+      "sha256": "ee5ad3604ae84b9bfb7542df18b5526f7e79766599953ef2ab447f93fc765830"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 9,
+      "filename": "ch9-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 142741,
+      "sha256": "6360d2c0c116ca38931eae2ecf89f65e82001f37b2bcc681230de372e19dd3d6"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 9,
+      "filename": "ch9-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 225714,
+      "sha256": "b67c00e95a01bee62f5a1a1629144442b9e391413af1456ac3daf6670b370756"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 10,
+      "filename": "ch10-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 149902,
+      "sha256": "af07239695e2b999328ed3b16ebd5548d35339bb65659ff6e2b3fb4055176092"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 10,
+      "filename": "ch10-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 263848,
+      "sha256": "6df0178e5b61ad0cdfb0cff52ec8c1c673a737d3983c4a028990659e3a8c2635"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 11,
+      "filename": "ch11-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 142382,
+      "sha256": "997018a09852a50fa4dee583c6b9beb3fee166b22fd1a1b9ac4f25bc50cdfc3c"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 11,
+      "filename": "ch11-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 119663,
+      "sha256": "5b06f1a867360b183400a691269afee2cf8112510b08bb3c5ce79bda6bca08fc"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 12,
+      "filename": "ch12-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 165135,
+      "sha256": "a8aa588f3c9d1962ea7d35598b9ea019dbaa835b86c6d8a8982f127e1b1b7db5"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 12,
+      "filename": "ch12-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 13449,
+      "sha256": "4ddd399c1c4578ed89f6bc04163f7e75b0ad7b279a2ae5ebfeb690ef1d994925"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 13,
+      "filename": "ch13-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 171299,
+      "sha256": "8729469cb2b0e261ed7f9a0ef74ee799f490060b15c20a11dfc94caee2a0995c"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 13,
+      "filename": "ch13-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 11242,
+      "sha256": "15f9c808acbab6541aea22c939e86e3301df74d38638e11cbf600f9d6b52d75a"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 14,
+      "filename": "ch14-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 159376,
+      "sha256": "64784a6525c97a49603ec3053cd3f6643342c4d39c43c550bf2413c8c73ce3cb"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 14,
+      "filename": "ch14-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 15507,
+      "sha256": "0cdf817d9cd11417af653103131563c5db30c3e3d625dbda864cf8b2727d950c"
+    },
+    {
+      "kind": "chapter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 15,
+      "filename": "ch15-ds-code-java.pdf",
+      "version": "v. 2026.12.27.3",
+      "size_bytes": 175024,
+      "sha256": "c56644264995593cd842bdc349b691038334ac1f1e102b966a0ac179ee7f45bc"
+    },
+    {
+      "kind": "starter",
+      "edition": "java",
+      "volume": 1,
+      "chapter": 15,
+      "filename": "ch15-ds-code-java-source.zip",
+      "version": null,
+      "size_bytes": 23148,
+      "sha256": "a3d9f63adc2d2e2c169c94593722619406da8358e929db0bb1737d4ff2c6e81a"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 1,
+      "filename": "ch1-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3291048,
+      "sha256": "39c24b0cbf85715721af13aa286b715e85454567697d5d2b8646fc99cc4adc25"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 2,
+      "filename": "ch2-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3264688,
+      "sha256": "a315faa1f969158e01a6c32b779b3348086040c90f3f52fa49c6e81fa4e2e832"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 3,
+      "filename": "ch3-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3343925,
+      "sha256": "200744032ea6b97778eeea9677534336a4b76a98858f8ff1860d10a027d022e3"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 4,
+      "filename": "ch4-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3269188,
+      "sha256": "998a079d43ee418cc9f222b2d7e0f62efdc56e40de067a45e4cb8ed2c5948c2b"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 5,
+      "filename": "ch5-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3290023,
+      "sha256": "95ed813fd26bb3b8e50e36990d1987a07d44cd38f04288cb972749ad264914e7"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 6,
+      "filename": "ch6-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3326747,
+      "sha256": "ec329bbdbd9ae5837af0fa807af71d92e861351241858439bb68be3d7448696f"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 7,
+      "filename": "ch7-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3366469,
+      "sha256": "bd4b488b24d4e7ecbdeb8a59530f80249583d4a3ef1103db24410c1238cb92da"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 8,
+      "filename": "ch8-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3434128,
+      "sha256": "e0a96a680ab9b9b766eea5ba29eb80ee9a1d09773186997a9124a1de8d5e9d16"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 9,
+      "filename": "ch9-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3424985,
+      "sha256": "5e8bedf098c37934722f40f1d9b74e4e99248958a79e549cc011c6e3126b1efa"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 10,
+      "filename": "ch10-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3437931,
+      "sha256": "d9fcdb826c3bc6a1cf9ed690f5f4e4ff7f40f31ef6f10e9f3632ba6d62a3a6e2"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 11,
+      "filename": "ch11-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3376308,
+      "sha256": "9fdb0720bf6b91db37a26396b4e24b3ca6371db1fbb62ccfe1fb39ffe44aafd9"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 12,
+      "filename": "ch12-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3475391,
+      "sha256": "9f8069f569cee45d82e870452d3f8086a7f8a9e29dccc15733382f7683351969"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 13,
+      "filename": "ch13-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3508849,
+      "sha256": "d87fb1ceeb5e0e10672b0f61c9dfa01ee1b25854694d889b8a07444a34688d52"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 14,
+      "filename": "ch14-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3473444,
+      "sha256": "886e1a9cc2da8bd16962c53036b46b765d4c777d6e971200e5f9265f36674f37"
+    },
+    {
+      "kind": "slides",
+      "edition": "core",
+      "volume": 1,
+      "chapter": 15,
+      "filename": "ch15-ds-core.pptx",
+      "version": null,
+      "size_bytes": 3516560,
+      "sha256": "f775d14952e8a09b81491e614ac8227ef68c95d1525f676df08d5170e0610610"
+    },
+    {
+      "kind": "slides-bundle",
+      "edition": "core",
+      "volume": 1,
+      "filename": "ds-core-volume-1-slides.zip",
+      "version": null,
+      "size_bytes": 49680182,
+      "sha256": "1ea4c594a5f47402435485a61a99254faf2af239b3ca56a73f698f8835fe6394"
+    }
+  ],
+  "volumes": [
+    {
+      "edition": "core",
+      "volume": 1,
+      "filename": "ds-core-volume-1.pdf",
+      "version": "v. 2026.12.27.1",
+      "chapters": [
+        {
+          "chapter": 1,
+          "version": "v. 2026.12.27.3",
+          "sha256": "293a0c4b498699bfe3e0739205b4e0d1e3281652a09b00f50aad1a5071b71c09"
+        },
+        {
+          "chapter": 2,
+          "version": "v. 2026.12.27.3",
+          "sha256": "cb380b55450492d7f17ba8082b5be53dbb7c19dc2dae68fab5c4d57886ada07a"
+        },
+        {
+          "chapter": 3,
+          "version": "v. 2026.12.27.3",
+          "sha256": "c63e86407f00f419ad5ecc9fa95ab59c88bdb4e6aab91ef39bdd8156c50190af"
+        },
+        {
+          "chapter": 4,
+          "version": "v. 2026.12.27.3",
+          "sha256": "ad7981682b782c3df917827946d47c04d4963249685e9956fabd7562df2fd87d"
+        },
+        {
+          "chapter": 5,
+          "version": "v. 2026.12.27.3",
+          "sha256": "77d7a4fd3a95ac1950762d08fb7a753aa28d27faa957959fec55ff740a15bfe2"
+        },
+        {
+          "chapter": 6,
+          "version": "v. 2026.12.27.3",
+          "sha256": "b9833aed4b047efdeffbf24d92b95eaac1e20242c1fd610a45d8b0b1aca57141"
+        },
+        {
+          "chapter": 7,
+          "version": "v. 2026.12.24.1",
+          "sha256": "ca242490344336cb4df82e35eb11c25373f306ff8c6310914e94ad6187c13eac"
+        },
+        {
+          "chapter": 8,
+          "version": "v. 2026.12.27.3",
+          "sha256": "f9d91b2f35b844e78c5a2837939936d13425dd3589fd0b6defc19771603b2051"
+        },
+        {
+          "chapter": 9,
+          "version": "v. 2026.12.27.3",
+          "sha256": "8a4af4878f2ddfa6a9f3ffa1426dc8ef118bc61e73a2b364f8ce716ddb9f6767"
+        },
+        {
+          "chapter": 10,
+          "version": "v. 2026.12.12.1",
+          "sha256": "3470c985f9dff023b5ec3630c2e3f4b8e7cbec2ecd33d79cbfa4f5ffd726d1b6"
+        },
+        {
+          "chapter": 11,
+          "version": "v. 2026.12.27.3",
+          "sha256": "64842632930064dd7ec3d5b8a0b8e3201b42da0ff21a513c311cab75ce8831ca"
+        },
+        {
+          "chapter": 12,
+          "version": "v. 2026.12.27.3",
+          "sha256": "ba494cb17e30dd19504527c084676fdf3d6502099cfaaa5d3db1a5b597d9513b"
+        },
+        {
+          "chapter": 13,
+          "version": "v. 2026.12.27.3",
+          "sha256": "0ba950130fd1530a022a64b83c3e81614a7b8e2df7788fb9b5de95c9b1f00d92"
+        },
+        {
+          "chapter": 14,
+          "version": "v. 2026.12.27.3",
+          "sha256": "3cad668b4e10e60c042584e939fb2117a9379f287e751179db75ff16de11bcf1"
+        },
+        {
+          "chapter": 15,
+          "version": "v. 2026.12.27.3",
+          "sha256": "451a99025ce414660598ede3edb24e2886f5dc12efe5db0061e6dbe07d65a46e"
+        }
+      ]
+    },
+    {
+      "edition": "python",
+      "volume": 1,
+      "filename": "ds-code-python-volume-1.pdf",
+      "version": "v. 2026.12.27.1",
+      "chapters": [
+        {
+          "chapter": 1,
+          "version": "v. 2026.12.27.3",
+          "sha256": "50a9f91049c3a394161051dc77bbb927269c5846d5a3d3cedf8b86a7af6e9963"
+        },
+        {
+          "chapter": 2,
+          "version": "v. 2026.12.27.3",
+          "sha256": "1b1c435b983f984ebc6063dfd68b9db8d09479e77ee075070789c0a0fac942c8"
+        },
+        {
+          "chapter": 3,
+          "version": "v. 2026.12.23.2",
+          "sha256": "d71e945b60720e6265a6a6aebdc56c6ff5af33102f6a1f385b6578ecb6a07a98"
+        },
+        {
+          "chapter": 4,
+          "version": "v. 2026.12.27.3",
+          "sha256": "211bbaef56144fa6010001b9241e8c94bdca3c21bf6118cd8769ad462427c1b8"
+        },
+        {
+          "chapter": 5,
+          "version": "v. 2026.12.27.3",
+          "sha256": "17df173dd9344490b4dd13e015acd721b03093aa877e6a1d0bc44f10dcb9dde6"
+        },
+        {
+          "chapter": 6,
+          "version": "v. 2026.12.27.3",
+          "sha256": "6f24db52ee462e63c327405d6dfa0be3f141010fc1d5e5cece233ac69ebf83d2"
+        },
+        {
+          "chapter": 7,
+          "version": "v. 2026.12.27.3",
+          "sha256": "ba9027127f79f5f91763a150703fe91706989de3b977024e72340b5246a63355"
+        },
+        {
+          "chapter": 8,
+          "version": "v. 2026.12.27.3",
+          "sha256": "5d49b608261ba9fde26d0ab4efd1bc9ecde18a97875a6ca1c683a4e15a5257f2"
+        },
+        {
+          "chapter": 9,
+          "version": "v. 2026.12.27.3",
+          "sha256": "160f0091d3a30118c36a4d55d7f68adb9ce3fb89225a1b11d50c62d77baf97a7"
+        },
+        {
+          "chapter": 10,
+          "version": "v. 2026.12.27.3",
+          "sha256": "ae8e7d5a1c30dcb6d93bdb2ef7da763818dd0b2bcf30616f2503b5b9793da117"
+        },
+        {
+          "chapter": 11,
+          "version": "v. 2026.12.27.3",
+          "sha256": "0666f83e792243b32e795b887c5948c1fef4df4f677f82d4e23542dac1e9d29f"
+        },
+        {
+          "chapter": 12,
+          "version": "v. 2026.12.27.3",
+          "sha256": "80ac1fb5ab38f93020933e2b0094d3f14f27ce6d9c5dfacb54a65abbabf575b7"
+        },
+        {
+          "chapter": 13,
+          "version": "v. 2026.12.27.3",
+          "sha256": "37ea14ef53e2aeb5c9f2fd60df6da6f8e4d1d65883021fc323897c8d64c82a12"
+        },
+        {
+          "chapter": 14,
+          "version": "v. 2026.12.27.3",
+          "sha256": "59663e7f269667be2ab5aefe93640aa95d709e8a1efab69f3b87751405074d64"
+        },
+        {
+          "chapter": 15,
+          "version": "v. 2026.12.27.3",
+          "sha256": "38a91c3f91a1993e6f70dc27caedf0d76a7a68fd67b9dbb6716aa1a419c80f40"
+        }
+      ]
+    },
+    {
+      "edition": "cpp",
+      "volume": 1,
+      "filename": "ds-code-cpp-volume-1.pdf",
+      "version": "v. 2026.12.27.1",
+      "chapters": [
+        {
+          "chapter": 1,
+          "version": "v. 2026.12.27.3",
+          "sha256": "909e0dc60aecc13e68a37c0b0e2bf5c87d71fb5404d30c8c39fa1b0dce408227"
+        },
+        {
+          "chapter": 2,
+          "version": "v. 2026.12.27.3",
+          "sha256": "80a8cd0a3f3affee38e5872e5274bb6345826f397a4901c8a6aaad36c33da4a6"
+        },
+        {
+          "chapter": 3,
+          "version": "v. 2026.12.27.3",
+          "sha256": "5f20ad95278d82d3d2523912b2a64f62071c457c9244e2b8ea66373f818dfa40"
+        },
+        {
+          "chapter": 4,
+          "version": "v. 2026.12.27.3",
+          "sha256": "a390ced311cca3b4ce3c9c75959a524b2260ef0ca3f1e97f04f65259fcfb9212"
+        },
+        {
+          "chapter": 5,
+          "version": "v. 2026.12.27.3",
+          "sha256": "6b1aeea7050a8ebdd01c5bb22ae203f7a8b28919c6e2cba7dac5fe03a12e6bc4"
+        },
+        {
+          "chapter": 6,
+          "version": "v. 2026.12.27.3",
+          "sha256": "8dd265506827724d784ccefb9efeafc1901dc7d17da434c8fd5ed977a892df78"
+        },
+        {
+          "chapter": 7,
+          "version": "v. 2026.12.27.3",
+          "sha256": "b738441ef2c65f0c70a137ec91b2c58ae0d708310bad0bf8f7c170a94bcae26e"
+        },
+        {
+          "chapter": 8,
+          "version": "v. 2026.12.27.3",
+          "sha256": "c447abe1f4fa92b0ae5d2280b986355a7727f269883bf5bd92a0fcf878ce7750"
+        },
+        {
+          "chapter": 9,
+          "version": "v. 2026.12.27.3",
+          "sha256": "7151fec03be0cf5e83422aa84ed62641536c79e2380d78378e8ce87df3b78793"
+        },
+        {
+          "chapter": 10,
+          "version": "v. 2026.12.27.3",
+          "sha256": "370ff72318fbdde7d5194f4e62afa6fa3fb0e8b2176fdebe70014b4ec6e2083e"
+        },
+        {
+          "chapter": 11,
+          "version": "v. 2026.12.27.3",
+          "sha256": "8dcb42a4b59d2e8b32527e1fa87071a2b719caa6688fab3bf7fdbdda6bd85544"
+        },
+        {
+          "chapter": 12,
+          "version": "v. 2026.12.27.3",
+          "sha256": "7c5f320a5db687eb4b0365fff32a6417ef40492cb3ef47e6c21de6b3e1bde7c9"
+        },
+        {
+          "chapter": 13,
+          "version": "v. 2026.12.27.3",
+          "sha256": "6ed7ece1bc74937bedc191d786184c9b4200408d599951377f26108be4dbc797"
+        },
+        {
+          "chapter": 14,
+          "version": "v. 2026.12.27.3",
+          "sha256": "88e748b3409106e3ef8324f2afa0c4c9a3d4ad39bb63316ae06c2f57a7cca9e8"
+        },
+        {
+          "chapter": 15,
+          "version": "v. 2026.12.27.3",
+          "sha256": "08d4cd9ba6980ea0c364d0aebddb0d34280433843cff6c075434e095664bc04c"
+        }
+      ]
+    },
+    {
+      "edition": "java",
+      "volume": 1,
+      "filename": "ds-code-java-volume-1.pdf",
+      "version": "v. 2026.12.27.1",
+      "chapters": [
+        {
+          "chapter": 1,
+          "version": "v. 2026.12.27.3",
+          "sha256": "88546e65130420e0728b498587e636b5760489c97bd05a85676323db2350e870"
+        },
+        {
+          "chapter": 2,
+          "version": "v. 2026.12.27.3",
+          "sha256": "baa7598b22063606af5e2a2bfb7381a52e7abfb9e0ebaabce0caae97c616a6db"
+        },
+        {
+          "chapter": 3,
+          "version": "v. 2026.12.27.3",
+          "sha256": "c5aa8e68279f16e09253704e769fb09e1ccce62bf9c9d3fb06d25904721e0c94"
+        },
+        {
+          "chapter": 4,
+          "version": "v. 2026.12.27.3",
+          "sha256": "004fb86439b0c63b4824667207c352024fcb034ca0499c4ba5055cd39728191b"
+        },
+        {
+          "chapter": 5,
+          "version": "v. 2026.12.27.3",
+          "sha256": "38e53bc89e824ba7694c8ad47367bab5a7d375ecd7526348539a61a3a0dd829c"
+        },
+        {
+          "chapter": 6,
+          "version": "v. 2026.12.27.3",
+          "sha256": "3d34e668d96d0ad8d54d8b617990652209c7d4a0d5f909ba07ef1950cd32457d"
+        },
+        {
+          "chapter": 7,
+          "version": "v. 2026.12.27.3",
+          "sha256": "4486142133a857dd103d92a53d5fbc629555a5fbd1d2b61bebe3fd2db6f4058f"
+        },
+        {
+          "chapter": 8,
+          "version": "v. 2026.12.27.3",
+          "sha256": "2bb6cfdcac89a95869aa0b0f10fe26fea756e15069d6aaacc491f2a67cb9be24"
+        },
+        {
+          "chapter": 9,
+          "version": "v. 2026.12.27.3",
+          "sha256": "6360d2c0c116ca38931eae2ecf89f65e82001f37b2bcc681230de372e19dd3d6"
+        },
+        {
+          "chapter": 10,
+          "version": "v. 2026.12.27.3",
+          "sha256": "af07239695e2b999328ed3b16ebd5548d35339bb65659ff6e2b3fb4055176092"
+        },
+        {
+          "chapter": 11,
+          "version": "v. 2026.12.27.3",
+          "sha256": "997018a09852a50fa4dee583c6b9beb3fee166b22fd1a1b9ac4f25bc50cdfc3c"
+        },
+        {
+          "chapter": 12,
+          "version": "v. 2026.12.27.3",
+          "sha256": "a8aa588f3c9d1962ea7d35598b9ea019dbaa835b86c6d8a8982f127e1b1b7db5"
+        },
+        {
+          "chapter": 13,
+          "version": "v. 2026.12.27.3",
+          "sha256": "8729469cb2b0e261ed7f9a0ef74ee799f490060b15c20a11dfc94caee2a0995c"
+        },
+        {
+          "chapter": 14,
+          "version": "v. 2026.12.27.3",
+          "sha256": "64784a6525c97a49603ec3053cd3f6643342c4d39c43c550bf2413c8c73ce3cb"
+        },
+        {
+          "chapter": 15,
+          "version": "v. 2026.12.27.3",
+          "sha256": "c56644264995593cd842bdc349b691038334ac1f1e102b966a0ac179ee7f45bc"
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "summary": "Initial public release of Volume I across Core and the C++, Java, and Python Code It companions."
+    }
+  ]
+}
