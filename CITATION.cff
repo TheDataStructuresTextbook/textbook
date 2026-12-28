@@ -3,12 +3,12 @@ message: "When citing this textbook, use the preferred book citation and include
 title: "The Data Structures Textbook"
 authors:
   - family-names: Baugh
-    given-names: John
+    given-names: John P.
 url: "https://thedatastructurestextbook.com"
 preferred-citation:
   type: book
   title: "The Data Structures Textbook"
   authors:
     - family-names: Baugh
-      given-names: John
+      given-names: John P.
   url: "https://thedatastructurestextbook.com"

@@ -2,7 +2,7 @@
 
 The Data Structures Textbook — Volume I, Chapters 1–15
 
-The JSON Schema in this folder describes the version 1 public release manifest. It supersedes the initial placeholder manifest template. The authoritative per-release asset is release-manifest.json, attached to the corresponding official GitHub Release. A copy in Git, named release-YYYY.MM.DD.N.json, records the same metadata at the release tag.
+The JSON Schema in this folder describes the version 1 public release manifest. The authoritative per-release asset is release-manifest.json, attached to the corresponding official GitHub Release. A copy in Git, named release-YYYY.MM.DD.N.json, records the same metadata at the release tag.
 
 Each release is a complete distribution snapshot, with four complete volumes, 60 individual chapter PDFs and any approved public student source ZIPs or Core lecture materials. The manifest contains metadata only; binary distribution files belong in GitHub Releases, not Git history. Instructor-only materials do not belong in either.
 

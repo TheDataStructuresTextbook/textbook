@@ -1,9 +1,14 @@
-# Public release manifests
+# Release manifests
 
-Create one JSON manifest per published release, for example `release-2027.01.12.1.json` (illustrative name).
+Each GitHub release includes a JSON manifest, recording the artifact
+filenames, editions, revisions, SHA-256 digests, and the individual
+chapter revisions included in each complete volume.
 
-Record the GitHub release tag, actual publication date, each public artifact's filename, edition, artifact kind (chapter, volume, starter bundle, etc.), internal version, and SHA-256 if available. For each volume, record the chapter versions that were included in that exact build.
+- [Volume I initial release — v2026.12.28.1](release-2026.12.28.1.json)
+- [Release manifest guide](RELEASE-MANIFEST-GUIDE.md)
+- [JSON Schema](release-manifest.schema.json)
+- [GitHub Releases](https://github.com/TheDataStructuresTextbook/textbook/releases)
 
-Retain the manifest in the corresponding release's assets and in the repository history. Do not invent version numbers: read the internal chapter and volume markings or the authoritative build records. The manifest is a record of what actually shipped, not a list of planned changes.
-
-See [manifest-template.json](manifest-template.json) for a blank template. Create a new copy for each release; it is not itself a publication record.
+The manifest attached to the corresponding GitHub release is the
+authoritative per-release asset. GitHub's publication timestamp
+identifies the actual publication date.

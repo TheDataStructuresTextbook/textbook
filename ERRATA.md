@@ -1,14 +1,11 @@
 # Official errata
 
-This page lists author-confirmed errors, their corrections, and the versions affected or known to contain the fix. Suspected errors can be submitted using the repository's Issues tab.
+This page lists confirmed errors, affected textbook revisions, and the
+first published release containing each correction.
 
-No author-confirmed public errata have been logged in this new repository yet. This statement does not mean the textbook is error-free.
+No confirmed public errata have been recorded. Readers are encouraged
+to [report suspected errors](https://github.com/TheDataStructuresTextbook/textbook/issues/new/choose).
 
-## Entry format
-
-| Issue | Edition / chapter / location | Affected version(s) | Correction | First corrected chapter version | First published release / date |
-| --- | --- | --- | --- | --- | --- | --- |
-
-Add rows after a report is verified. Use "Awaiting publication" until the actual release is available. If not all affected versions are known, identify the versions that have been verified instead of guessing.
-
-Keep historical entries available so readers can correct older copies.
+Please include the edition, chapter, revision, and page or section when
+reporting a problem. The [release history](CHANGELOG.md) lists published
+revisions; older releases remain available for readers using earlier copies.

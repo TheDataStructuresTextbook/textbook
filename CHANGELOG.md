@@ -1,15 +1,21 @@
 # Revision history
 
-This changelog records published revisions to the textbook. Each entry identifies the release tag, publication date, affected editions and chapters, and significant corrections or improvements. The individual chapter and volume versions are recorded in the release manifest.
+## [v2026.12.28.1](https://github.com/TheDataStructuresTextbook/textbook/releases/tag/v2026.12.28.1) — December 28, 2026
 
-No public releases have been recorded in this new repository yet.
+Initial public release of Volume I (Chapters 1–15).
 
-## Entry format
+- Four complete textbook volumes: Core, C++, Java, and Python.
+- 60 individual chapter PDFs.
+- 45 student Code It source-code packages.
+- 15 Core lecture presentations and one complete Volume I slide archive.
 
-For each new release, record:
+All four complete volumes have revision **v. 2026.12.27.1**. Individual
+chapter revisions are recorded in the
+[release manifest](manifests/release-2026.12.28.1.json).
 
-- Release tag and actual publication date.
-- Release link.
-- Affected edition and chapter(s).
-- Summary of changes, with related issue numbers where applicable.
-- Corrected chapter versions and affected volume versions (or a link to the manifest).
+### Licensing clarification — December 28, 2026
+
+The original publicly distributed student source code is licensed under
+the [MIT License](LICENSE-CODE.txt). The textbooks remain licensed under
+CC BY-NC-SA 4.0. This clarification does not change the release assets
+or their version numbers. See [LICENSE.md](LICENSE.md) for details.

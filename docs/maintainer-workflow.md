@@ -2,35 +2,51 @@
 
 ## Issue triage
 
-1. Review each report, search for duplicates, and verify the affected version(s).
-2. Apply edition, type, and priority labels as appropriate. Form dropdowns expose the edition to the maintainer but do not automatically apply edition labels.
-3. Set one workflow status label at a time. Use the status labels `status: needs review`, `status: confirmed`, `status: fixed - awaiting release`, and `status: published`.
-4. A confirmed erratum belongs in ERRATA.md with its affected versions and verified correction. If it is not yet publicly fixed, mark it as awaiting publication.
-5. Assign the issue to an upcoming release milestone if the target is known. Milestones represent planned releases, not proof of actual publication.
+1. Review each report, search for duplicates, and verify the affected revision(s).
+2. Apply edition, type, and priority labels as appropriate. The edition dropdown in the issue form does not automatically apply edition labels.
+3. Use one workflow status label at a time: `status: needs review`, `status: confirmed`, `status: fixed - awaiting release`, or `status: published`.
+4. Add confirmed errata to [ERRATA.md](../ERRATA.md) with the verified affected revisions. Record the correction when known, the first corrected chapter and volume revisions, and the first public release and date; mark corrections awaiting release as such. Do not guess unknown versions.
+5. Assign confirmed issues to a target release milestone when known. Milestones indicate plans, not publication.
 
 ## Correction and release
 
-1. Make the change in private authoring source and increment only the affected chapter versions.
-2. Verify content, accessibility, and affected cross-language companions. Rebuild affected volumes and give them the correct volume version.
-3. Build a complete release asset snapshot: include all public files expected at latest-release download links, including unchanged assets under stable filenames.
-4. Record the exact chapter and volume versions, asset filenames and actual publication date in the release manifest. Prepare the release as a draft, attach files, inspect public/private boundaries, and publish only when ready.
-5. Refer to the resolved issue number in release notes and CHANGELOG.md. Use ERRATA.md to record the confirmed correction and actual first public release.
-6. Post a [resolution record](issue-resolution-template.md) as a comment, remove obsolete workflow labels, add the published status, and close the issue as completed. Reference the actual release URL. If the issue was not an error, use the appropriate closure reason instead.
-7. Close the milestone when the associated work is done; move deferred issues to a later milestone.
-
-Avoid auto-closing an issue when a source edit is merged: readers may still have no access to the corrected publication. Close it only when the correction has actually shipped.
+1. Correct the private authoring files and increment only the affected artifact revisions.
+2. Verify the correction, accessibility, and any affected companion editions. Rebuild affected complete volumes and assign their independent volume revisions.
+3. Prepare a complete public release snapshot. Include unchanged artifacts under their stable filenames and preserve their exact bytes and revisions.
+4. Generate and verify the release manifest against the [schema and guide](../manifests/README.md). Record exact filenames, revisions, sizes, digests, and volume membership. A draft manifest may have a null publication date; GitHub's publication timestamp establishes the actual date.
+5. Create a draft release. Inspect the complete asset list and the files themselves for accuracy and private or instructor-only content. Publish only after approval.
+6. Record the actual release, publication date, and significant changes in [CHANGELOG.md](../CHANGELOG.md). Update [ERRATA.md](../ERRATA.md) for confirmed corrections.
+7. Post the [resolution comment](issue-resolution-template.md), apply the published status label, and close the issue as completed only after its correction is publicly available. For reports that are not errors, use the appropriate closure reason.
+8. Close the milestone when its work is complete; move deferred issues to a later milestone.
+9. Synchronize, build, verify, and deploy the website from its separate private repository.
 
 ## Version policy
 
-- Chapter version: v. YYYY.MM.DD.N.
-- Volume version: independent version of an assembled volume.
-- GitHub release tag: vYYYY.MM.DD.N, representing a complete public snapshot.
-- Advertise a stable latest release link and version-specific archived links.
-- Never replace a previously published PDF with different bytes under the same immutable release tag; issue a new release.
+- Chapter revision: `v. YYYY.MM.DD.N`.
+- Volume revision: independent revision of an assembled volume.
+- GitHub release tag: `vYYYY.MM.DD.N`, representing a complete public snapshot.
+- Public download links use exact release tags. Keep earlier releases available for readers using older materials.
+- Never change the bytes of an artifact under a previously published immutable release tag. Publish a new release and increment the affected artifact revisions as necessary.
 
-## Before first publication
+## Before each publication
 
-- Verify the organization's real name and URL.
-- Approve the code-package licensing policy before making code public.
-- Inspect the staged Git files and all release assets for private authoring materials or solutions.
-- Populate the release manifest from verified data, not sample values.
+- Verify content, internal revisions, accessibility, and volume membership.
+- Review source-code and other licensing notices; preserve applicable third-party notices.
+- Inspect all staged Git files and release assets. Exclude editable textbook masters, private audit reports, instructor solutions, and other restricted materials.
+- Validate the release manifest and its digests against the exact staged assets.
+- Verify that the release is complete, then publish it and confirm its actual publication date.
+
+## Recording confirmed errata
+
+For each entry, record the issue link, edition, chapter and location, verified
+affected revision(s), correction, first corrected chapter and volume revisions
+(as applicable), and first public release/date. Retain historical entries so
+readers can identify and correct older copies.
+
+## Recording release history
+
+For each entry in CHANGELOG.md, include the tag, actual publication date,
+release link, affected editions and chapters, significant changes, related
+issue numbers where applicable, and a link to the exact release manifest.
+Keep licensing-only or documentation-only clarifications distinct from
+changes to downloadable assets.
