@@ -1,0 +1,338 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "The Data Structures Textbook – Volume I public release manifest",
+  "description": "Immutable complete snapshot. Runtime validators additionally verify actual date validity, unique logical keys and case-insensitive filenames, coverage of all 64 PDFs, slide bundle coverage, volume member versions and hashes, and the corresponding GitHub assets.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "release_tag",
+    "publication_date",
+    "summary",
+    "artifacts",
+    "volumes",
+    "changes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "release_tag": {
+      "type": "string",
+      "pattern": "^v[0-9]{4}\\.[0-9]{2}\\.[0-9]{2}\\.[1-9][0-9]*$"
+    },
+    "publication_date": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "format": "date"
+        }
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "artifacts": {
+      "type": "array",
+      "minItems": 64,
+      "maxItems": 999,
+      "items": {
+        "$ref": "#/$defs/artifact"
+      }
+    },
+    "volumes": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "$ref": "#/$defs/volume"
+      }
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/change"
+      }
+    }
+  },
+  "$defs": {
+    "edition": {
+      "enum": [
+        "core",
+        "python",
+        "cpp",
+        "java"
+      ]
+    },
+    "chapter": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 15
+    },
+    "version": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "pattern": "^v\\. [0-9]{4}\\.[0-9]{2}\\.[0-9]{2}\\.[1-9][0-9]*$"
+        }
+      ]
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "filename": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*$"
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "edition",
+        "volume",
+        "filename",
+        "version",
+        "size_bytes",
+        "sha256"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "chapter",
+            "volume",
+            "starter",
+            "slides",
+            "slides-bundle"
+          ]
+        },
+        "edition": {
+          "$ref": "#/$defs/edition"
+        },
+        "volume": {
+          "const": 1
+        },
+        "chapter": {
+          "$ref": "#/$defs/chapter"
+        },
+        "filename": {
+          "$ref": "#/$defs/filename"
+        },
+        "version": {
+          "$ref": "#/$defs/version"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "sha256": {
+          "$ref": "#/$defs/digest"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "chapter",
+                  "starter",
+                  "slides"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "chapter"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "chapter"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "chapter",
+                  "volume"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "filename": {
+                "pattern": "\\.pdf$"
+              },
+              "version": {
+                "type": "string",
+                "pattern": "^v\\. [0-9]{4}\\.[0-9]{2}\\.[0-9]{2}\\.[1-9][0-9]*$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "starter"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "filename": {
+                "pattern": "\\.zip$"
+              },
+              "edition": {
+                "enum": [
+                  "python",
+                  "cpp",
+                  "java"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "slides"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "filename": {
+                "pattern": "\\.pptx$"
+              },
+              "edition": {
+                "const": "core"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "slides-bundle"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "filename": {
+                "pattern": "\\.zip$"
+              },
+              "edition": {
+                "const": "core"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "member": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chapter",
+        "version",
+        "sha256"
+      ],
+      "properties": {
+        "chapter": {
+          "$ref": "#/$defs/chapter"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^v\\. [0-9]{4}\\.[0-9]{2}\\.[0-9]{2}\\.[1-9][0-9]*$"
+        },
+        "sha256": {
+          "$ref": "#/$defs/digest"
+        }
+      }
+    },
+    "volume": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "edition",
+        "volume",
+        "filename",
+        "version",
+        "chapters"
+      ],
+      "properties": {
+        "edition": {
+          "$ref": "#/$defs/edition"
+        },
+        "volume": {
+          "const": 1
+        },
+        "filename": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*\\.pdf$"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^v\\. [0-9]{4}\\.[0-9]{2}\\.[0-9]{2}\\.[1-9][0-9]*$"
+        },
+        "chapters": {
+          "type": "array",
+          "minItems": 15,
+          "maxItems": 15,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/member"
+          }
+        }
+      }
+    },
+    "change": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary"
+      ],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "edition": {
+          "$ref": "#/$defs/edition"
+        },
+        "chapter": {
+          "$ref": "#/$defs/chapter"
+        },
+        "issue_numbers": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  }
+}
